@@ -1,0 +1,888 @@
+DefineMenuPage: [CAN'T DENY THAT VIEW]
+ConfigurationFile: [Can't Deny That View\cant_deny_that_view.ini]
+Content:	{
+				{	ItemType: [Control]
+					ControlTitle: [Silence Look Prompt Sound]
+					Section: [sounds]
+					SettingName: [silenceLookPromptSound]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Silences the sound played when the look prompt appears.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Silence Hint Prompt Sound]
+					Section: [sounds]
+					SettingName: [silenceHintPromptSound]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Silences the sound played when the hint prompt appears.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Silence Talk Chime]
+					Section: [sounds]
+					SettingName: [silenceTalkChime]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Silences the chime played when a conversation becomes available, at a person or at an object.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Silence Accept Click]
+					Section: [sounds]
+					SettingName: [silenceAcceptClick]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Silences the click played when a conversation is accepted.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Remove Object Glint]
+					Section: [effects]
+					SettingName: [removeObjectGlint]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Removes the pulsing glow effect from pickups and collectibles. Applied when an object is first loaded, so enabling when an object is already in view does not remove the effect.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Remove Prompt Light Sweep]
+					Section: [effects]
+					SettingName: [removePromptSweep]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Removes the light sweep across a special item's yellow prompt. The prompt stays yellow.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Hide Look Prompt]
+					Section: [prompts]
+					SettingName: [hideLookPrompt]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Hides the look prompt.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Hide Interact Prompts]
+					Section: [prompts]
+					SettingName: [hideInteractPrompts]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Hides the prompts at pick-ups and doors, and the other prompts with no icon. Does not hide conversation, inspect or journal prompts.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Hide Conversation Prompts]
+					Section: [prompts]
+					SettingName: [hideConversationPrompts]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Hides the prompts that start a conversation.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Hide Inspect Prompts]
+					Section: [prompts]
+					SettingName: [hideInspectPrompts]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Hides the prompts that start an inspection of an object.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Hide Journal Prompts]
+					Section: [prompts]
+					SettingName: [hideJournalPrompts]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Hides the prompts at journal entries.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Hide Stealth Kill Prompts]
+					Section: [prompts]
+					SettingName: [hideStealthKillPrompts]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Hides the stealth kill prompts.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Hide Grab Prompts]
+					Section: [prompts]
+					SettingName: [hideGrabPrompts]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Hides the grab and strike prompts.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Hide Dodge Prompts]
+					Section: [prompts]
+					SettingName: [hideDodgePrompts]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Hides the dodge prompts.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Hide Button Mash Prompts]
+					Section: [prompts]
+					SettingName: [hideButtonMashPrompts]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Hides the button mash prompts. Prompts already made when this is turned on stay until they are made again.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Hide Weapon Cross Prompts]
+					Section: [prompts]
+					SettingName: [hideWeaponCrossPrompts]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Hides the weapon cross's prompts, such as hold to craft and hold to swap. Prompts already made when this is turned on stay until they are made again.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Hide Inspect HUD]
+					Section: [prompts]
+					SettingName: [hideInspectHud]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Hides the prompts shown while inspecting a collectible. Prompts already made when this is turned on stay until they are made again.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Hide Lock Pick Prompts]
+					Section: [prompts]
+					SettingName: [hideLockPickPrompts]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Hides the lock pick prompts. Prompts already made when this is turned on stay until they are made again. Turned off while <b>Hide Minigame Prompts</b> is ON, the lock pick prompts it hid stay hidden until they are made again.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Hide Minigame Prompts]
+					Section: [prompts]
+					SettingName: [hideMinigamePrompts]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Hides the minigame prompts. Prompts already made when this is turned on stay until they are made again. Turned off while <b>Hide Lock Pick Prompts</b> is ON, the minigame prompts it hid stay hidden until they are made again.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Hide Reminders]
+					Section: [prompts]
+					SettingName: [hideReminders]
+					ControlType: [Toggle]
+					ToggleDisabledValue: ["OFF" = 0]
+					ToggleEnabledValue: ["ON" = 1]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Hides the reminder prompts. Tutorial cards are kept. Prompts already made when this is turned on stay until they are made again.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [Hide HUD]
+					Section: [hud]
+					SettingName: [hideHud]
+					ControlType: [Selector]
+					SelectorValues: ["Off" = 0, "Always" = 1, "By Key" = 2]
+					DefaultValue: [0]
+					MarkAsModified: [True]
+					ControlDependency: []
+					ControlDescription:	[
+											Hides the HUD elements chosen below. The game's own HUD settings chosen are switched to <b>OFF</b> on its HUD page while the HUD is hidden, and restored when it is shown again. <b>By Key</b> hides and shows it with the HUD key below.
+										]
+				}
+				{	ItemType: [Control]
+					ControlTitle: [HUD Key]
+					Section: [hud]
+					SettingName: [hudKey]
+					SecondarySettingName: [hudKeySecondary]
+					ControlType: [Keybind]
+					KeybindAllowMenuKeys: [True]
+					KeybindAllowGameplayKeys: [False]
+					DefaultValue: [0x75]
+					MarkAsModified: [True]
+					ControlDependency: [hideHud = 2]
+					ControlDependencyDescription:	[
+														To modify this setting, set <b>Hide HUD</b> to <b>By Key</b>.
+													]
+					ControlDescription:	[
+											When <b>Hide HUD</b> is set to <b>By Key</b>, use this key to toggle the visibility of the HUD elements selected below.
+											
+											This key is independent of the game's own Hide HUD key.
+										]
+				}
+				{	ItemType: [List]
+					Section: [hudElements]
+					SettingName: [hiddenElements]
+					ListDependency: [hud.hideHud != 0]
+					ListDependencyDescription:	[
+													To modify this setting, set <b>Hide HUD</b> to <b>Always</b> or <b>By Key</b>.
+												]
+					ListItems:	{
+									{	ItemType: [Heading]
+										HeadingTitle: [Hidden by the Game's Own Settings]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Reticles]
+										Section: [hudElements]
+										SettingName: [reticles]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [reticles]
+										DefaultValue: [0]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of the reticle.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Weapon Cross]
+										Section: [hudElements]
+										SettingName: [weaponCross]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [weaponCross]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of the weapon cross.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Slot Prompts]
+										Section: [hudElements]
+										SettingName: [slotPrompts]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [slotPrompts]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of the weapon cross' slot prompts.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Damage Indicators]
+										Section: [hudElements]
+										SettingName: [damageIndicators]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [damageIndicators]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of damage indicators.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Awareness Indicators]
+										Section: [hudElements]
+										SettingName: [awarenessIndicators]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [awarenessIndicators]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of awareness indicators.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Hit Markers]
+										Section: [hudElements]
+										SettingName: [hitMarkers]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [hitMarkers]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of hit markers.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Arc-Throw Path]
+										Section: [hudElements]
+										SettingName: [arcThrow]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [arcThrow]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of the arc-throw path.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Health and Weapon]
+										Section: [hudElements]
+										SettingName: [healthAndWeapon]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [healthAndWeapon]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of the health and weapon HUD. This is the combined setting that toggles the health bar, the weapon and ammo display and status effects.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Health Bar]
+										Section: [hudElements]
+										SettingName: [healthBar]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [healthBar]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of the health bar.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Weapon and Ammo Display]
+										Section: [hudElements]
+										SettingName: [weaponAndAmmoDisplay]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [weaponAndAmmoDisplay]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of the weapon and ammo display.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Status Effects]
+										Section: [hudElements]
+										SettingName: [statusEffects]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [statusEffects]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of status effects.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Tutorial Messages]
+										Section: [hudElements]
+										SettingName: [tutorialMessages]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [tutorialMessages]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of tutorial messages.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Hints]
+										Section: [hudElements]
+										SettingName: [hints]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [hints]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of hint prompts.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Speedrun Timer]
+										Section: [hudElements]
+										SettingName: [speedrunTimer]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [speedrunTimer]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of the speedrun timer.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Pick-Up Notifications]
+										Section: [hudElements]
+										SettingName: [pickUpNotifications]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [pickUpNotifications]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of pick-up notifications.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Dodge Prompts]
+										Section: [hudElements]
+										SettingName: [dodgePrompts]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [dodgePrompts]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of dodge prompts.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Grab/Strike Prompts]
+										Section: [hudElements]
+										SettingName: [grabStrikePrompts]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [grabStrikePrompts]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of grab/strike prompts.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Pick-Up Prompts]
+										Section: [hudElements]
+										SettingName: [pickUpPrompts]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [pickUpPrompts]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of pick-up prompts.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Interact Prompts]
+										Section: [hudElements]
+										SettingName: [interactPrompts]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [interactPrompts]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of interact prompts.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Collectible Tracking]
+										Section: [hudElements]
+										SettingName: [collectibleTracking]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [collectibleTracking]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of collectible tracking.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Boss Health]
+										Section: [hudElements]
+										SettingName: [bossHealth]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [bossHealth]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of boss health bars in No Return.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Listen Mode Indicators]
+										Section: [hudElements]
+										SettingName: [listenModeIndicators]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [listenModeIndicators]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of the listen mode markers for supply caches and dead drops in No Return.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Gambits]
+										Section: [hudElements]
+										SettingName: [gambits]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [gambits]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of gambit messages in No Return.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Mods]
+										Section: [hudElements]
+										SettingName: [mods]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [mods]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of mod activations in No Return.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Encounter Display]
+										Section: [hudElements]
+										SettingName: [encounterDisplay]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [encounterDisplay]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of the encounter display in No Return.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Hideout Currency]
+										Section: [hudElements]
+										SettingName: [hideoutCurrency]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [hideoutCurrency]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of the hideout currency display in No Return.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Enemy Markers]
+										Section: [hudElements]
+										SettingName: [enemyMarkers]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [enemyMarkers]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of enemy markers in No Return.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Countdown]
+										Section: [hudElements]
+										SettingName: [countdown]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [countdown]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of wave and encounter countdowns in No Return.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Performance HUD]
+										Section: [hudElements]
+										SettingName: [performanceHud]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [performanceHud]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of the performance HUD.
+															]
+									}
+									{	ItemType: [Heading]
+										HeadingTitle: [Hidden by Can't Deny That View]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Button Prompts]
+										Section: [hudElements]
+										SettingName: [buttonPrompts]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [buttonPrompts]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of button prompts (e.g. the look prompt).
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Messages]
+										Section: [hudElements]
+										SettingName: [messages]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [messages]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of on screen messages.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Stealth Kill Prompts]
+										Section: [hudElements]
+										SettingName: [stealthKillPrompts]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [stealthKillPrompts]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of stealth kill prompts.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Listen Mode Icons]
+										Section: [hudElements]
+										SettingName: [listenModeIcons]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [listenModeIcons]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of listen mode icons.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Inspect Pages]
+										Section: [hudElements]
+										SettingName: [inspectPages]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [inspectPages]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of prompts while inspecting a collectible.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Localization Text]
+										Section: [hudElements]
+										SettingName: [localizationText]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [localizationText]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of localisation text.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Minigames]
+										Section: [hudElements]
+										SettingName: [minigames]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [minigames]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of minigame prompts.
+															]
+									}
+									{	ItemType: [ListControl]
+										ControlTitle: [Death Tips]
+										Section: [hudElements]
+										SettingName: [deathTips]
+										ControlType: [Toggle]
+										ToggleDisabledValue: ["OFF" = 0]
+										ToggleEnabledValue: ["ON" = 1]
+										ListItemValue: [deathTips]
+										DefaultValue: [1]
+										MarkAsModified: [True]
+										ControlDependency: []
+										ControlDescription:	[
+																Hide HUD will toggle the visibility of the tips shown after a death. This also hides the continue button prompt, so a death will show a completely black screen.
+															]
+									}
+								}
+				}
+			}

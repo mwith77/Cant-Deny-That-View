@@ -1,0 +1,38 @@
+#include <winver.h>
+
+/* Version resource */
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION    1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK  VS_FFI_FILEFLAGSMASK
+ FILEFLAGS      0x0L
+ FILEOS         VOS_NT_WINDOWS32
+ FILETYPE       VFT_DLL
+ FILESUBTYPE    VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName",      "mwith77"
+            VALUE "FileDescription",  "Can't Deny That View"
+            VALUE "FileVersion",      "v1.0.0"
+            VALUE "InternalName",     "cant_deny_that_view"
+            VALUE "LegalCopyright",   "mwith77"
+            VALUE "OriginalFilename", "cant_deny_that_view.dll"
+            VALUE "ProductName",      "Can't Deny That View"
+            VALUE "ProductVersion",   "v1.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+/* Default settings, Part I */
+DEFAULT_SETTINGS RCDATA "..\\The Last of Us - Part 1\\Mods\\Can't Deny That View\\cant_deny_that_view.ini"
+
+/* Default settings, Part II */
+PART_TWO_DEFAULT_SETTINGS RCDATA "..\\The Last of Us - Part 2\\Mods\\Can't Deny That View\\cant_deny_that_view.ini"
